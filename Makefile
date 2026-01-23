@@ -6,7 +6,7 @@
 #    By: kasakamo <kasakamo@student.42tokyo.jp>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/24 05:17:58 by kasakamo          #+#    #+#              #
-#    Updated: 2025/11/12 11:12:40 by kasakamo         ###   ########.fr        #
+#    Updated: 2026/01/23 17:32:27 by kasakamo         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -18,7 +18,7 @@ CFLAGS = -Wall -Wextra -Werror -Iinclude
 SRC_DIR = src
 OBJ_DIR = obj
 
-SRCS = main.c ft_atoi.c
+SRCS = main.c utils.c routine.c monitor.c ft_atoi.c
 SRC_FILES = $(addprefix $(SRC_DIR)/, $(SRCS))
 OBJS = $(SRC_FILES:$(SRC_DIR)/%.c=$(OBJ_DIR)/%.o)
 
